@@ -1,32 +1,35 @@
 # 测试样例
 
-输入：
+第一次输入：
 
 ```input
-ABCDEFG BDCAFEG BDCAFEG DCBFGEA
+CAST CAST SAT  AT  A  TASA
+```
+
+第二次输入：
+
+```input
+CASTCCCAASTT
+```
+
+第三次输入：
+
+```input
+110011110110110110001111010
 ```
 
 输出：
 
 ```output
-请依次输入：第一条先序 第一条中序 第二条中序 第二条后序
-ABCDEFG BDCAFEG BDCAFEG DCBFGEA
-先序+中序构造
-先序：A B C D E F G
-中序：B D C A F E G
-后序：D C B F G E A
-层次：A B E C F G D
-树的高度：4
-结点总数：7
-叶子结点数：3
-非叶子结点数：4
-中序+后序构造
-先序：A B C D E F G
-中序：B D C A F E G
-后序：D C B F G E A
-层次：A B E C F G D
-树的高度：4
-结点总数：7
-叶子结点数：3
-非叶子结点数：4
+版本二：给定一段文本，自行统计得到字符和词频
+请输入文本：
+CAST CAST SAT  AT  A  TASA
+统计结果：C:2  A:7  S:4  T:5
+编码表：C:110  A:0  S:111  T:10
+请输入待编码的字符串：
+CASTCCCAASTT
+CASTCCCAASTT -> 110011110110110110001111010
+请输入 01 编码串：
+110011110110110110001111010
+110011110110110110001111010 -> CASTCCCAASTT
 ```

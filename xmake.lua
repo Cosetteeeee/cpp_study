@@ -2,6 +2,10 @@ add_rules("mode.debug")
 
 set_defaultmode("debug")
 
+set_plat("mingw")
+
+set_arch("x86_64")
+
 set_languages("c99", "cxx23")
 
 set_toolchains("clang")
@@ -255,6 +259,14 @@ target("BinarySortTree")
 target("DualSequenceTree")
     set_kind("binary")
     add_files("DualSequenceTree/*.cpp")
+    add_includedirs("C:/msys64/ucrt64/include/c++/v1")
+    add_cxxflags("--target=x86_64-w64-mingw32", "-stdlib=libc++", "-Wno-macro-redefined")
+    add_shflags("--target=x86_64-w64-mingw32", "-stdlib=libc++")
+    add_ldflags("--target=x86_64-w64-mingw32", "-stdlib=libc++", {force = true})
+
+target("HuffmanTree")
+    set_kind("binary")
+    add_files("HuffmanTree/*.cpp")
     add_includedirs("C:/msys64/ucrt64/include/c++/v1")
     add_cxxflags("--target=x86_64-w64-mingw32", "-stdlib=libc++", "-Wno-macro-redefined")
     add_shflags("--target=x86_64-w64-mingw32", "-stdlib=libc++")

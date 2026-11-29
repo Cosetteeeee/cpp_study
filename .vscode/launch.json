@@ -237,6 +237,15 @@
       "args": [],
       "cwd": "${workspaceFolder}/DualSequenceTree",
       "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch HuffmanTree",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/HuffmanTree.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/HuffmanTree",
+      "preLaunchTask": "xmake build"
     }
   ]
 }
