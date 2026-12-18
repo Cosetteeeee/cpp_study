@@ -246,6 +246,51 @@
       "args": [],
       "cwd": "${workspaceFolder}/HuffmanTree",
       "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch GraphDAG",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/GraphDAG.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/GraphDAG",
+      "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch BFMatch",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/BFMatch.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/BFMatch",
+      "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch SparseMatrix",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/SparseMatrix.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/SparseMatrix",
+      "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch SymmetricMatrix",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/SymmetricMatrix.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/SymmetricMatrix",
+      "preLaunchTask": "xmake build"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch SeqSearch",
+      "program": "${workspaceFolder}/build/mingw/x86_64/debug/SeqSearch.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/SeqSearch",
+      "preLaunchTask": "xmake build"
     }
   ]
 }
